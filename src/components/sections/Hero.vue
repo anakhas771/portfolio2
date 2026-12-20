@@ -13,9 +13,7 @@
         </div>
 
         <div class="lg:column-gap spacing-t grid w-full grid-cols-12">
-          <div
-            class="col-span-full flex flex-col items-start gap-14 sm:col-span-4"
-          >
+          <div class="col-span-full flex flex-col items-start gap-14 sm:col-span-4">
             <div class="overflow-hidden">
               <svg
                 id="down-arrow"
@@ -38,8 +36,8 @@
             </div>
 
             <p class="sr-only">
-              A freelance full-stack developer, cutting-edge technologies to
-              deliver comprehensive solutions for your business.
+              B.Tech Computer Science graduate seeking administration, office
+              support and operations opportunities in the UAE.
             </p>
             <p
               v-html="whoAmI"
@@ -49,48 +47,35 @@
 
             <div class="relative origin-left overflow-hidden sm:scale-150">
               <div id="contact-btn" class="flex -translate-y-full">
-                <!-- <Button
-                  :data-cal-namespace="dataCalNamespace"
-                  :data-cal-link="dataCalLink"
-                  :data-cal-config="dataCalConfig"
-                  class="contact"
-                  label="Get in touch"
-                /> -->
-                <Button label="Get in touch" url="https://wa.me/967775367671" />
+                <Button label="Explore my profile" url="#about-me-section" />
               </div>
             </div>
           </div>
 
           <div
             id="profile-container"
-            class="relative col-span-4 mt-10 h-[20vh] max-w-lg flex-col rounded-lg select-none sm:mt-0 sm:h-full md:flex md:h-[50vh]"
+            class="relative col-span-4 mt-10 flex h-[20vh] max-w-lg flex-col justify-center rounded-lg bg-[#171714] p-3 text-center select-none sm:mt-0 sm:h-full md:h-[50vh]"
           >
-            <div class="overlay bg-flax-smoke-50 absolute inset-0 z-2"></div>
-            <img
-              id="profile-img"
-              :src="profile"
-              alt="Ebraheem profile"
-              class="size-full scale-90 rounded-lg object-cover object-top brightness-110 grayscale"
-            />
+            <div class="absolute inset-0 rounded-lg border border-white/10"></div>
+            <div class="relative z-10 flex flex-col items-center justify-center">
+              <span class="font-fancy text-[clamp(3rem,7vw,6rem)] leading-none font-extrabold tracking-tight">AS</span>
+              <span class="heading-6 mt-3 tracking-[0.25em] uppercase">Anakha S</span>
+              <span class="mt-2 text-[10px] tracking-[0.2em] text-flax-smoke-400 uppercase sm:text-xs">
+                Administration • Operations
+              </span>
+            </div>
           </div>
 
-          <!-- content-end justify-self-end  -->
-          <div
-            class="relative col-span-8 size-full overflow-clip text-end sm:col-span-4"
-          >
+          <div class="relative col-span-8 size-full overflow-clip text-end sm:col-span-4">
             <div
               id="available-for-work"
               class="absolute right-0 bottom-0 flex translate-y-full flex-col items-end"
             >
-              <p
-                class="3xl:text-base block leading-snug font-medium -tracking-tight uppercase"
-              >
-                Available for freelance work
+              <p class="3xl:text-base block leading-snug font-medium -tracking-tight uppercase">
+                Open to UAE opportunities
               </p>
-              <h3
-                class="3xl:heading-1 heading-1-alt font-fancy block leading-none font-bold -tracking-tight"
-              >
-                {{ AvailableForWorkDate }}
+              <h3 class="3xl:heading-1 heading-1-alt font-fancy block leading-none font-bold -tracking-tight">
+                UAE
               </h3>
             </div>
           </div>
@@ -105,17 +90,13 @@
   import { onBeforeMount, ref } from 'vue';
   import { MyName, Star } from '../design';
   import { Button } from '@/components/common';
-  import { profile } from '@/assets/images';
-  import { getAvailableForWorkDate, textSplitterIntoChar } from '@/functions';
-  // import { dataCalConfig, dataCalLink, dataCalNamespace } from '@/data';
+  import { textSplitterIntoChar } from '@/functions';
 
   const whoAmI = ref(
-    'A freelance full-stack developer, cutting-edge technologies to deliver comprehensive solutions for your business.',
+    'A B.Tech Computer Science graduate from Kerala, building a career in administration, office support and operations. Comfortable with digital tools, structured information and learning new systems.',
   );
-  const AvailableForWorkDate = ref('');
 
   onBeforeMount(() => {
     whoAmI.value = textSplitterIntoChar(whoAmI.value);
-    AvailableForWorkDate.value = getAvailableForWorkDate();
   });
 </script>
