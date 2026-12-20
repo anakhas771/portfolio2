@@ -4,12 +4,11 @@ import sitemap from 'vite-plugin-sitemap';
 import { robots } from 'vite-plugin-robots';
 import tailwindcss from '@tailwindcss/vite';
 
-// https://vitejs.dev/config/
 export default defineConfig({
-  base: '/portfolio/',
+  // Vercel serves the portfolio from the domain root.
+  base: '/',
   build: {
     sourcemap: true,
-    // terserOptions:
     chunkSizeWarningLimit: 1600,
   },
   plugins: [
@@ -17,9 +16,8 @@ export default defineConfig({
     vue(),
     robots(),
     sitemap({
-      hostname: 'https://hetari.github.io/',
-      basePath: 'portfolio',
-      changefreq: 'hourly', // default: 'daily'
+      hostname: 'https://anakha-portfolio.vercel.app',
+      changefreq: 'weekly',
       priority: 1,
     }),
   ],
@@ -28,13 +26,7 @@ export default defineConfig({
       '@': '/src',
     },
   },
-  server: {
-    // watch: {
-    //   usePolling: true,
-    //   interval: 1000,
-    //   ignored: ['!**/src/**/*.{js,ts,jsx,tsx}'],
-    // },
-  },
+  server: {},
   optimizeDeps: {
     exclude: ['@tailwindcss/vite'],
     force: true,

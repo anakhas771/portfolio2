@@ -14,14 +14,11 @@
         <p
           class="heading-6 text-flax-smoke-300/85 col-span-4 col-start-0 text-center text-nowrap md:col-start-4"
         >
-          ( SERVICES )
+          ( ROLE-READY SKILLS )
         </p>
-        <p
-          class="heading-4 font-fancy col-span-8 w-full text-balance sm:font-semibold md:col-span-5"
-        >
-          User-Friendly interface don't happen by chance, they are built with
-          intention. I code intuitive responsive solutions that make your users'
-          journey effortless
+        <p class="heading-4 font-fancy col-span-8 w-full text-balance sm:font-semibold md:col-span-5">
+          Practical digital, administrative and communication skills for
+          office support and operations roles.
         </p>
       </div>
     </div>
@@ -33,7 +30,6 @@
           :key="index"
           :number="index + 1"
           :title="card.title"
-          :body="card.body"
           :headings="card.headings"
           :shape="card.shape"
           class="border-flax-smoke-500/50 sticky border-t bg-[#0B0B0A]"
@@ -50,48 +46,59 @@
   import { onBeforeMount, onMounted, ref } from 'vue';
   import { ServicesCard } from '..';
 
-  const whatIDo = ref('My services /');
+  const whatIDo = ref('Skills & tools /');
 
   const servicesCardProps = [
     {
-      title: 'Web Development',
-      body: 'I create custom-coded websites specifically for your brand. I focus on making sure they are scalable, fast, accessible, and have engaging animations to provide a memorable experience for users.',
-      headings: ['Modern Websites', 'Motion & Animations', 'Scalability'],
-      shape: `<svg viewBox="0 0 200 200"  xmlns="http://www.w3.org/2000/svg">
-  <path d="M100 0C103.395 53.7596 146.24 96.6052 200 100C146.24 103.395 103.395 146.24 100 200C96.6052 146.24 53.7596 103.395 0 100C53.7596 96.6052 96.6052 53.7596 100 0Z"/>
-  </svg>
-  `,
-    },
-    {
-      title: 'Advanced Solutions',
-      body: 'I specialize in developing advanced web applications that redefine the possibilities of online platforms, crafting progressive web apps and integrating complex systems.',
+      title: 'Microsoft Excel & Office',
       headings: [
-        'Progressive Web Apps',
-        'Complex Integrations',
-        'Innovative Tech Solutions',
+        'Excel formulas: SUM, AVERAGE, COUNT & IF',
+        'Conditional formulas: SUMIF, SUMIFS, COUNTIF & COUNTIFS',
+        'Lookups: VLOOKUP, XLOOKUP, INDEX & MATCH',
+        'Text and date functions',
+        'Conditional formatting, data validation & drop-downs',
+        'Sorting, filtering, tables & duplicate removal',
+        'PivotTables, charts & reports',
+        'Word document formatting & PowerPoint presentations',
       ],
       shape: `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-  <path d="M127.14 200C99.9942 200 99.9943 167.423 72.8487 167.423C41.6048 167.423 0 158.386 0 127.133C0 99.9885 32.5678 99.9885 32.5678 72.8445C32.5678 41.6139 41.6048 0 72.8602 0C100.006 0 100.006 32.5774 127.151 32.5774C158.384 32.5774 200 41.6139 200 72.8675C200 100.012 167.421 100.012 167.421 127.156C167.409 158.444 158.384 200 127.14 200Z" />
-  </svg>
-  `,
+  <path d="M100 0C103.395 53.7596 146.24 96.6052 200 100C146.24 103.395 103.395 146.24 100 200C96.6052 146.24 53.7596 103.395 0 100C53.7596 96.6052 96.6052 53.7596 100 0Z"/>
+  </svg>`,
     },
     {
-      title: 'Code Optimization',
-      body: 'Your website deserves to be seen, speed, and responsiveness. By optimizing load times, improving user experiences, I ensure your site runs smoothly and efficiently.',
+      title: 'SQL & Database Fundamentals',
       headings: [
-        'Modern Frameworks',
-        'Responsive Design',
-        'Speed Optimization',
+        'SQL queries: SELECT, INSERT, UPDATE & DELETE',
+        'Filtering and sorting: WHERE, ORDER BY & DISTINCT',
+        'Grouping: GROUP BY & HAVING',
+        'Joins: INNER JOIN & LEFT JOIN',
+        'Aggregate functions: COUNT, SUM, AVG, MIN & MAX',
+        'Relational tables, primary keys & foreign keys',
+        'Data retrieval, accuracy & basic database management',
       ],
-      shape: `<svg  viewBox="0 0 200 200"  xmlns="http://www.w3.org/2000/svg">
-  <path d="M100 0L170.711 29.2893L200 100L170.711 170.711L100 200L29.2893 170.711L0 100L29.2893 29.2893L100 0Z" />
-  </svg>
-  `,
+      shape: `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <path d="M127.14 200C99.9942 200 99.9943 167.423 72.8487 167.423C41.6048 167.423 0 158.386 0 127.133C0 99.9885 32.5678 99.9885 32.5678 72.8445C32.5678 41.6139 41.6048 0 72.8602 0C100.006 0 100.006 32.5774 127.151 32.5774C158.384 32.5774 200 41.6139 200 72.8675C200 100.012 167.421 100.012 167.421 127.156C167.409 158.444 158.384 200 127.14 200Z"/>
+  </svg>`,
+    },
+    {
+      title: 'Administration & Communication',
+      headings: [
+        'Data entry & digital record management',
+        'Digital filing & document formatting',
+        'Email and telephone correspondence',
+        'Calendar, appointment & meeting support',
+        'Customer service & team coordination',
+        'Task prioritization, accuracy & follow-up',
+        'Languages: English, Hindi & Tamil',
+      ],
+      shape: `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <path d="M100 0L170.711 29.2893L200 100L170.711 170.711L100 200L29.2893 170.711L0 100L29.2893 29.2893L100 0Z"/>
+  </svg>`,
     },
   ];
 
   onBeforeMount(() => {
-    whatIDo.value = textSplitterIntoChar('What I do /', true);
+    whatIDo.value = textSplitterIntoChar('Skills & tools /', true);
   });
 
   onMounted(() => {
@@ -99,16 +106,8 @@
   });
 
   const getStyle = (index: number) => {
-    if (index === 0) {
-      return 'top-[calc(20vh_+_0em)] mb-[17.25em]';
-    }
-
-    if (index === 1) {
-      return 'top-[calc(20vh_+_5.75em)] mb-[11.5em]';
-    }
-
-    if (index === 2) {
-      return 'top-[calc(20vh_+_11.5em)] mb-[5.75em]';
-    }
+    if (index === 0) return 'top-[calc(20vh_+_0em)] mb-[17.25em]';
+    if (index === 1) return 'top-[calc(20vh_+_5.75em)] mb-[11.5em]';
+    if (index === 2) return 'top-[calc(20vh_+_11.5em)] mb-[5.75em]';
   };
 </script>

@@ -31,38 +31,36 @@
     </div>
 
     <div class="padding-y md:column-gap mt-6 grid grid-cols-12">
-      <div
-        class="pointer-events-none col-span-full content-end rounded-lg select-none md:col-span-4"
-      >
-        <img
-          :src="profile2"
-          class="aspect-[1/1.5] rounded-lg object-cover object-top mix-blend-screen brightness-90 grayscale"
-          alt="Headshot of Ebraheem facing a camera"
-        />
-      </div>
       <div class="col-span-11 mt-10 md:col-span-8 md:col-start-6">
-        <p
-          class="heading-4 relative w-full max-w-[40ch] leading-snug font-medium text-balance"
-        >
-          With a passion for design and development, I take projects from
-          ideation to launch, ensuring a seamless journey that leaves a lasting
-          positive impact on the digital landscape and your business.
+        <p class="heading-4 relative w-full max-w-[40ch] leading-snug font-medium text-balance">
+          I’m Anakha S, a B.Tech Computer Science and Engineering graduate from
+          Kerala, India, preparing for an entry-level career in administration,
+          office support and operations in the UAE.
         </p>
 
-        <div
-          class="text-flax-smoke-300 mt-[5%] flex justify-start gap-10 sm:gap-20"
-        >
+        <div class="text-flax-smoke-300 mt-[5%] flex justify-start gap-10 sm:gap-20">
           <p class="heading-6 text-flax-smoke-300/85 text-center text-nowrap">
             ( ABOUT ME )
           </p>
-          <p class="heading-6 font-fancy w-full text-balance sm:max-w-[40ch]">
-            Creating great web experiences is my primary focus. I ensure each
-            project leaves users with a feel-good sensation through meticulous
-            attention to detail and user-centric design principles. <br /><br />
-            When I'm not immersed in web development and design, you can find me
-            sharing insights about my freelance journey on <i>&Xopf;</i>,
-            loudly, playing music (Funk), or just relaxing.
-          </p>
+          <div class="heading-6 font-fancy w-full text-balance sm:max-w-[40ch]">
+            <p>
+              My education and technical internship have strengthened my
+              digital confidence, structured problem-solving and ability to
+              learn new systems. I am developing practical office skills in
+              Microsoft Excel, Word, PowerPoint and SQL, with an interest in
+              accurate records, organized documentation and reliable
+              administrative support.
+            </p>
+            <p class="mt-6">
+              I’m interested in entry-level opportunities such as
+              Administrative Assistant, Office Assistant, Receptionist, Data
+              Entry Clerk and Operations Coordinator. I’m based in Kerala and
+              open to relocating to the UAE.
+            </p>
+            <p class="mt-6">
+              <strong>Language proficiency:</strong> English · Hindi · Tamil
+            </p>
+          </div>
         </div>
       </div>
     </div>
@@ -75,23 +73,13 @@
     xToZero,
     animateAboutMeSectionLeave,
   } from '@/animations';
-  import { profile2 } from '@/assets/images';
   import { textSplitterIntoChar } from '@/functions';
   import { onBeforeMount, onMounted, ref } from 'vue';
 
-  const aboutMe = ref('ٍSelected Projects /');
-
-  // const initialPath = ref(`M0 0H${width.value}  V${height.value} H0 Z`);
-  // const targetPath = ref(
-  //   `M0 0H${width.value}L${width.value * 0.9} ${height.value}H${width.value * 0.1}L0 0Z`,
-  // );
+  const aboutMe = ref('A little about me /');
 
   onBeforeMount(() => {
-    aboutMe.value = textSplitterIntoChar(
-      'Programmer, Developer, Web-animator/',
-      true,
-      true,
-    );
+    aboutMe.value = textSplitterIntoChar('A little about me /', true, true);
   });
 
   onMounted(() => {

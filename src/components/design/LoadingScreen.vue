@@ -19,31 +19,22 @@
         :class="{ 'text-4xl font-bold md:text-6xl': true }"
       >
         <h3 class="overflow-clip">
-          <span
-            class="loading-text inline-block translate-y-full will-change-auto"
-          >
-            Hetari
+          <span class="loading-text inline-block translate-y-full will-change-auto">
+            Anakha S
           </span>
         </h3>
 
         <p class="overflow-clip">
-          <span
-            class="loading-text inline-block translate-y-full opacity-70 will-change-auto"
-          >
+          <span class="loading-text inline-block translate-y-full opacity-70 will-change-auto">
             &copy; Folio {{ new Date().getFullYear() }}
           </span>
         </p>
 
         <p class="heading-6 overflow-clip font-normal">
-          <span
-            class="loading-text absolute bottom-10 left-5 inline-block font-mono sm:left-14"
-          >
-            Version 1.4v
+          <span class="loading-text absolute bottom-10 left-5 inline-block font-mono sm:left-14">
+            Personal Portfolio
           </span>
-
-          <span
-            class="loading-text absolute right-5 bottom-10 inline-block animate-pulse font-mono sm:right-14"
-          >
+          <span class="loading-text absolute right-5 bottom-10 inline-block animate-pulse font-mono sm:right-14">
             Loading...
           </span>
         </p>
@@ -70,18 +61,14 @@
 
   const { width, height } = useWindowSize();
   let curveHeight = computed(() => {
-    // Default for larger screens
     let multiplier = 0.3;
 
     if (width.value < 600) {
-      // Smaller multiplier for phones
       multiplier = 0.15;
     } else if (width.value < 900) {
-      // Adjust for tablets or medium screens
       multiplier = 0.2;
     }
 
-    // multiplier *= -1;
     return height.value + height.value * multiplier;
   });
   const initialPath = ref(
@@ -106,18 +93,14 @@
     );
   });
 
-  // TODO: remove it
   watch(
     [width, height],
     () => {
       initialPath.value = `M0 0 L${width.value} 0 L${width.value} ${height.value} Q${width.value / 2} ${curveHeight.value} 0 ${height.value} L0 0`;
       targetPath.value = `M0 0 L${width.value} 0 L${width.value} ${height.value} Q${width.value / 2} ${height.value} 0 ${height.value}  L0 0`;
-
       pathData.value = initialPath.value;
     },
-    {
-      immediate: true,
-    },
+    { immediate: true },
   );
 
   watch(isLoading, (newVal) => {

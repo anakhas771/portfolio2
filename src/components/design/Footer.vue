@@ -1,7 +1,5 @@
 <template>
-  <footer
-    class="relative flex flex-col items-center justify-center gap-20 p-[2%]"
-  >
+  <footer class="relative flex flex-col items-center justify-center gap-20 p-[2%]">
     <div class="grid w-full grid-cols-2 text-base sm:gap-x-6 md:grid-cols-12">
       <div
         v-for="section in footerSections"
@@ -9,9 +7,7 @@
         class="flex flex-col md:col-span-3"
         :class="{ 'md:col-span-6': section.title === 'Menu' }"
       >
-        <p
-          class="heading-5 border-flax-smoke-400 w-full border-b pb-2 font-bold"
-        >
+        <p class="heading-5 border-flax-smoke-400 w-full border-b pb-2 font-bold">
           {{ section.title }}
         </p>
         <div class="mt-2 space-y-1">
@@ -29,23 +25,19 @@
     <div class="grid w-full grid-cols-12">
       <div class="col-span-7 place-content-center md:col-span-6">
         <h6 class="heading-4 sm:heading-2 leading-none font-bold">
-          © {{ new Date().getFullYear() }} Huy <br />
+          © {{ new Date().getFullYear() }} Anakha S. <br />
           All rights reserved.
         </h6>
       </div>
 
-      <div
-        class="col-span-5 place-content-center max-sm:place-content-end md:col-span-3"
-      >
-        <p class="heading-6 font-bold uppercase">Hetari's Local time</p>
-        <p class="heading-6">{{ myLocalTime }}</p>
-        <p class="heading-6 font-bold uppercase">Your Local time</p>
-        <p class="heading-6">{{ userLocalTime }}</p>
+      <div class="col-span-5 place-content-center max-sm:place-content-end md:col-span-3">
+        <p class="heading-6 font-bold uppercase">Based in</p>
+        <p class="heading-6">Kerala, India</p>
+        <p class="heading-6 mt-2 font-bold uppercase">Career interest</p>
+        <p class="heading-6">UAE · Admin & Operations</p>
       </div>
 
-      <div
-        class="hidden md:col-span-2 md:col-start-11 md:block lg:col-span-1 lg:col-start-12"
-      >
+      <div class="hidden md:col-span-2 md:col-start-11 md:block lg:col-span-1 lg:col-start-12">
         <MagneticEffect divId="scroll-to-top" textId="scroll-to-top-icon">
           <div
             @click="lenis.scrollTo('#app', { duration: 2 })"
@@ -62,20 +54,8 @@
               color="#000000"
               fill="none"
             >
-              <path
-                d="M12 4L12 20"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-              <path
-                d="M16.9998 8.99996C16.9998 8.99996 13.3174 4.00001 11.9998 4C10.6822 3.99999 6.99982 9 6.99982 9"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
+              <path d="M12 4L12 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M16.9998 8.99996C16.9998 8.99996 13.3174 4.00001 11.9998 4C10.6822 3.99999 6.99982 9 6.99982 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </div>
         </MagneticEffect>
@@ -85,33 +65,13 @@
 </template>
 
 <script setup lang="ts">
-  import { navbarLinks, resourceLinks, socialLinks } from '@/data';
+  import { navbarLinks, socialLinks } from '@/data';
   import { Link } from '..';
-  import { onMounted, ref } from 'vue';
   import { lenis } from '@/main';
   import MagneticEffect from '../MagneticEffect.vue';
-  import moment from 'moment-timezone';
 
-  // Combine footer sections dynamically
   const footerSections = [
     { title: 'Menu', links: navbarLinks },
-    { title: 'Socials', links: socialLinks },
-    { title: 'Resources', links: resourceLinks },
+    { title: 'Contact', links: socialLinks },
   ];
-
-  const myLocalTime = ref('');
-  const userLocalTime = ref('');
-
-  onMounted(() => {
-    myLocalTime.value = moment.tz('Asia/Aden').format('h:mm:ss a');
-    setInterval(() => {
-      myLocalTime.value = moment.tz('Asia/Aden').format('h:mm:ss a');
-    }, 1000);
-
-    const userTimeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-    userLocalTime.value = moment.tz(userTimeZone).format('h:mm:ss a');
-    setInterval(() => {
-      userLocalTime.value = moment.tz(userTimeZone).format('h:mm:ss a');
-    }, 1000);
-  });
 </script>
