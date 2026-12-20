@@ -65,14 +65,13 @@
 </template>
 
 <script setup lang="ts">
-  import { navbarLinks, resourceLinks, socialLinks } from '@/data';
+  import { navbarLinks, socialLinks } from '@/data';
   import { Link } from '..';
   import { lenis } from '@/main';
   import MagneticEffect from '../MagneticEffect.vue';
 
   const footerSections = [
     { title: 'Menu', links: navbarLinks },
-    { title: 'Links', links: socialLinks },
-    { title: 'Resources', links: resourceLinks },
+    { title: 'Contact', links: socialLinks },
   ];
 </script>
