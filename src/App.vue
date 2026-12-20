@@ -44,16 +44,13 @@
 
   <main class="relative min-h-full">
     <Hero />
-    <div
-      class="text-flax-smoke-200 relative rounded-t-3xl bg-[#0B0B0A] py-[5%]"
-    >
+    <div class="text-flax-smoke-200 relative rounded-t-3xl bg-[#0B0B0A] py-[5%]">
       <Services />
       <Marquee />
       <Works />
     </div>
 
     <aboutMe />
-    <People />
     <Contact />
   </main>
 
@@ -63,7 +60,6 @@
 <script setup lang="ts">
   import {
     Hero,
-    People,
     Services,
     Works,
     aboutMe,
@@ -103,8 +99,6 @@
 
   onMounted(() => {
     document.body.classList.add('stop-scrolling');
-    // TODO:
-    // window.scrollTo(0, 0);
 
     setTimeout(() => {
       requestAnimationFrame(raf);
