@@ -89,7 +89,7 @@
   import { MyName, Star } from '../design';
   import { Button } from '@/components/common';
   import { textSplitterIntoChar } from '@/functions';
-  import profile from '@/assets/images/anakha-profile.jpg';
+  import profile from '@/assets/images/anakha-profile.webp';
 
   const whoAmI = ref(
     'A B.Tech Computer Science graduate from Kerala, building a career in administration, office support and operations. Comfortable with digital tools, structured information and learning new systems.',
