@@ -16,13 +16,17 @@
         Interested in entry-level administration, office support or operations
         opportunities. I welcome the opportunity to connect with teams in the UAE.
       </p>
+      <p class="heading-6 text-flax-smoke-200 mt-8 break-all">
+        anakhas771@gmail.com
+      </p>
       <div class="mt-12 flex flex-wrap items-center justify-center gap-4">
-        <Button label="GitHub profile" url="https://github.com/anakhas771" />
-        <Button label="Portfolio website" url="https://anakha-portfolio.vercel.app" />
+        <Button label="Email me" url="mailto:anakhas771@gmail.com" />
+        <Button label="LinkedIn" url="https://www.linkedin.com/in/anakhas07" />
+        <Button label="Instagram" url="https://www.instagram.com/_an_akha__/" />
       </div>
       <div class="absolute right-5 bottom-5 left-5 flex items-center justify-center">
         <p class="heading-6 text-flax-smoke-500 text-center">
-          For professional enquiries · Connect through my public profile
+          For professional enquiries · Email or connect on LinkedIn
         </p>
       </div>
     </div>
