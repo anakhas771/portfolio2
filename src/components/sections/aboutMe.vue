@@ -65,7 +65,7 @@
               open to relocating to the UAE.
             </p>
             <p class="mt-6">
-              <strong>Languages:</strong> English · Hindi · Tamil
+              <strong>Language proficiency:</strong> English · Hindi · Tamil
             </p>
           </div>
         </div>
