@@ -31,18 +31,18 @@
     </div>
 
     <div class="padding-y md:column-gap mt-6 grid grid-cols-12">
-      <div class="pointer-events-none col-span-full flex min-h-[18rem] items-center justify-center rounded-lg bg-[#171714] p-8 select-none md:col-span-4">
-        <div class="text-center">
-          <p class="font-fancy text-[clamp(5rem,10vw,9rem)] leading-none font-extrabold tracking-tight">AS</p>
-          <p class="heading-6 mt-4 tracking-[0.25em] uppercase">Anakha S</p>
-          <p class="mt-2 text-xs tracking-widest text-flax-smoke-400 uppercase">Kerala, India</p>
-        </div>
+      <div class="pointer-events-none col-span-full overflow-hidden rounded-lg bg-[#171714] select-none md:col-span-4">
+        <img
+          :src="profile"
+          class="aspect-[1/1.5] size-full rounded-lg object-cover object-center"
+          alt="Professional portrait of Anakha S"
+        />
       </div>
       <div class="col-span-11 mt-10 md:col-span-8 md:col-start-6">
         <p class="heading-4 relative w-full max-w-[40ch] leading-snug font-medium text-balance">
           I’m Anakha S, a B.Tech Computer Science and Engineering graduate from
-          Kerala, India, building a career in administration, office support
-          and operations in the UAE.
+          Kerala, India, preparing for an entry-level career in administration,
+          office support and operations in the UAE.
         </p>
 
         <div class="text-flax-smoke-300 mt-[5%] flex justify-start gap-10 sm:gap-20">
@@ -53,16 +53,19 @@
             <p>
               My education and technical internship have strengthened my
               digital confidence, structured problem-solving and ability to
-              learn new systems. I’m building practical office skills in
-              Microsoft Excel, Word and PowerPoint, and I value accurate
-              information, organized records, clear communication and reliable
-              follow-through.
+              learn new systems. I am developing practical office skills in
+              Microsoft Excel, Word, PowerPoint and SQL, with an interest in
+              accurate records, organized documentation and reliable
+              administrative support.
             </p>
             <p class="mt-6">
               I’m interested in entry-level opportunities such as
               Administrative Assistant, Office Assistant, Receptionist, Data
               Entry Clerk and Operations Coordinator. I’m based in Kerala and
               open to relocating to the UAE.
+            </p>
+            <p class="mt-6">
+              <strong>Languages:</strong> English · Hindi · Tamil
             </p>
           </div>
         </div>
@@ -79,6 +82,7 @@
   } from '@/animations';
   import { textSplitterIntoChar } from '@/functions';
   import { onBeforeMount, onMounted, ref } from 'vue';
+  import profile from '@/assets/images/anakha-profile.jpg';
 
   const aboutMe = ref('A little about me /');
 
