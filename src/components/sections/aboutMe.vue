@@ -31,13 +31,6 @@
     </div>
 
     <div class="padding-y md:column-gap mt-6 grid grid-cols-12">
-      <div class="pointer-events-none col-span-full overflow-hidden rounded-lg bg-[#171714] select-none md:col-span-4">
-        <img
-          :src="profile"
-          class="aspect-[1/1.5] size-full rounded-lg object-cover object-center"
-          alt="Professional portrait of Anakha S"
-        />
-      </div>
       <div class="col-span-11 mt-10 md:col-span-8 md:col-start-6">
         <p class="heading-4 relative w-full max-w-[40ch] leading-snug font-medium text-balance">
           I’m Anakha S, a B.Tech Computer Science and Engineering graduate from
@@ -82,7 +75,6 @@
   } from '@/animations';
   import { textSplitterIntoChar } from '@/functions';
   import { onBeforeMount, onMounted, ref } from 'vue';
-  import profile from '@/assets/images/anakha-profile.webp';
 
   const aboutMe = ref('A little about me /');
 
