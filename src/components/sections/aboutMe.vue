@@ -82,7 +82,7 @@
   } from '@/animations';
   import { textSplitterIntoChar } from '@/functions';
   import { onBeforeMount, onMounted, ref } from 'vue';
-  import profile from '@/assets/images/anakha-profile.jpg';
+  import profile from '@/assets/images/anakha-profile.webp';
 
   const aboutMe = ref('A little about me /');
 
