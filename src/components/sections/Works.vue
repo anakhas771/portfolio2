@@ -2,15 +2,15 @@
   <section id="works" class="common-padding mb-20">
     <div class="flex flex-col">
       <h3 class="heading-1 text-start leading-none font-bold uppercase">
-        Career foundations /
+        Experience & projects /
       </h3>
       <div class="md:column-gap text-flax-smoke-300 mt-[5%] grid grid-cols-12 justify-end lg:grid">
         <p class="heading-6 text-flax-smoke-300/85 col-span-4 text-center text-nowrap lg:col-start-2">
           ( BACKGROUND )
         </p>
         <p class="heading-4 font-fancy col-span-8 w-full text-balance sm:font-semibold lg:col-span-7">
-          My education, internship and professional training provide a digital
-          foundation for organized, accurate and adaptable office support.
+          Education, internship and certifications form the foundation.
+          Role-related Excel, reporting and office projects can be added here later.
         </p>
       </div>
     </div>
@@ -40,6 +40,15 @@
         </div>
       </article>
     </div>
+
+    <div class="border-flax-smoke-500/50 mt-8 rounded-lg border border-dashed p-6 sm:p-8">
+      <p class="heading-5 font-bold uppercase">Practical projects — coming soon</p>
+      <p class="heading-6 text-flax-smoke-300 mt-3 max-w-[60ch]">
+        This space is reserved for role-related work samples such as an Excel
+        reporting dashboard, an employee or inventory tracker, and SQL data
+        exercises once those projects are completed.
+      </p>
+    </div>
   </section>
 </template>
 
@@ -60,11 +69,11 @@
       tags: ['Techolas Technologies', '2025'],
     },
     {
-      category: 'Professional Training',
-      title: 'Additional Certifications',
+      category: 'Certifications',
+      title: 'Python Programming & Microsoft Excel',
       description:
-        'Advanced Diploma in AI & ML — Skill Development Council Canada (2025). AI/ML & Python Programming — Global India Techno Hub (2025).',
-      tags: ['AI & ML', 'Python', '2025'],
+        'Training and certification topics: Python Programming and Microsoft Excel.',
+      tags: ['Python Programming', 'Microsoft Excel'],
     },
   ];
 </script>
