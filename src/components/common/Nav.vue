@@ -50,13 +50,13 @@
 
       <div class="w-full">
         <div class="text-flax-smoke-50 mt-2 h-full font-normal">
-          <p class="text-left text-sm font-bold uppercase">Email address</p>
-          <Link
-            class="font-medium tracking-wider"
-            tag="p"
-            label="hetari4all@gmail.com"
-            url="mailto:hetari4all@gmail.com"
-          />
+          <p class="text-left text-sm font-bold uppercase">Career interest</p>
+          <p class="font-medium tracking-wide">
+            Administration · Office Support · Operations
+          </p>
+          <p class="mt-2 text-sm text-flax-smoke-400">
+            Based in Kerala, India · Open to UAE relocation
+          </p>
           <div class="mt-6 flex flex-wrap justify-start gap-1">
             <Button
               class="contact border-flax-smoke-600 border opacity-0"
@@ -87,7 +87,7 @@
             id="name"
             class="font-fancy flex items-start text-xl font-extrabold uppercase md:text-3xl"
           >
-            hetari
+            anakha
             <span
               class="font-fancy inline! origin-center! text-xl transition-transform duration-500 ease-in-out group-hover:rotate-[360deg]"
               >&copy;</span
@@ -97,11 +97,9 @@
       </MagneticEffect>
 
       <div class="flex justify-start">
-        <p
-          class="heading-6 font-fancy text-flax-smoke-400 hidden font-bold uppercase select-none md:block"
-        >
-          available for freelancers <br />
-          work and collaboration
+        <p class="heading-6 font-fancy text-flax-smoke-400 hidden font-bold uppercase select-none md:block">
+          open to UAE roles <br />
+          administration & operations support
         </p>
       </div>
       <div class="flex">
@@ -120,13 +118,12 @@
     </nav>
   </header>
 </template>
+
 <script setup lang="ts">
   import { onMounted, ref, watch } from 'vue';
-
   import { Link, BurgerMenuBtn, MagneticEffect } from '..';
   import { Circles } from '../design';
   import { Button } from '../common';
-
   import {
     animateNavbarEnter,
     animateNavbarLeave,
@@ -139,8 +136,6 @@
 
   const toggleBtnClickAnimation = () => {
     isNavbarOpen.value = !isNavbarOpen.value;
-
-    // animate the X on the button
     document.getElementById('magneto')?.classList.toggle('active');
 
     const x = document.getElementById('navbar') as HTMLDivElement;
