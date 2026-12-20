@@ -47,23 +47,21 @@
 
             <div class="relative origin-left overflow-hidden sm:scale-150">
               <div id="contact-btn" class="flex -translate-y-full">
-                <Button label="Explore my profile" url="#about-me-section" />
+                <Button label="Email me" url="mailto:anakhas771@gmail.com" />
               </div>
             </div>
           </div>
 
           <div
             id="profile-container"
-            class="relative col-span-4 mt-10 flex h-[20vh] max-w-lg flex-col justify-center rounded-lg bg-[#171714] p-3 text-center select-none sm:mt-0 sm:h-full md:h-[50vh]"
+            class="relative col-span-4 mt-10 h-[20vh] max-w-lg overflow-hidden rounded-lg bg-[#171714] select-none sm:mt-0 sm:h-full md:h-[50vh]"
           >
-            <div class="absolute inset-0 rounded-lg border border-white/10"></div>
-            <div class="relative z-10 flex flex-col items-center justify-center">
-              <span class="font-fancy text-[clamp(3rem,7vw,6rem)] leading-none font-extrabold tracking-tight">AS</span>
-              <span class="heading-6 mt-3 tracking-[0.25em] uppercase">Anakha S</span>
-              <span class="mt-2 text-[10px] tracking-[0.2em] text-flax-smoke-400 uppercase sm:text-xs">
-                Administration • Operations
-              </span>
-            </div>
+            <img
+              :src="profile"
+              alt="Professional portrait of Anakha S"
+              class="size-full rounded-lg object-cover object-center"
+            />
+            <div class="pointer-events-none absolute inset-0 rounded-lg border border-white/10"></div>
           </div>
 
           <div class="relative col-span-8 size-full overflow-clip text-end sm:col-span-4">
@@ -91,6 +89,7 @@
   import { MyName, Star } from '../design';
   import { Button } from '@/components/common';
   import { textSplitterIntoChar } from '@/functions';
+  import profile from '@/assets/images/anakha-profile.jpg';
 
   const whoAmI = ref(
     'A B.Tech Computer Science graduate from Kerala, building a career in administration, office support and operations. Comfortable with digital tools, structured information and learning new systems.',
