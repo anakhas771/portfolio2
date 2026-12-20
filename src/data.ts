@@ -1,81 +1,49 @@
-// Nav type
+// Navigation
 export type navLinkType = {
   label: string;
   url: string;
 };
 
-// Nav
 const navLinks = [
-  {
-    label: 'Services',
-    url: '#services',
-  },
-  {
-    label: 'Projects',
-    url: '#works',
-  },
-  {
-    label: 'About',
-    url: '#about-me-section',
-  },
-  {
-    label: 'Testimonials',
-    url: '#testimonials-section',
-  },
-  {
-    label: 'Contact',
-    url: '#contact-section',
-  },
+  { label: 'Skills', url: '#services' },
+  { label: 'Career Highlights', url: '#works' },
+  { label: 'About', url: '#about-me-section' },
+  { label: 'Contact', url: '#contact-section' },
 ];
+
 const navbarLinks = [
-  {
-    label: 'Home',
-    url: '#app',
-  },
+  { label: 'Home', url: '#app' },
   ...navLinks,
 ];
 
+// Public professional links
 const socialLinks = [
   {
-    label: 'X',
-    url: 'https://x.com/hetaridev',
-  },
-  {
-    label: 'Telegram',
-    url: 'https://t.me/e_1_e',
-  },
-  {
     label: 'GitHub',
-    url: 'https://github.com/hetari',
+    url: 'https://github.com/anakhas771',
   },
   {
-    label: 'LinkedIn',
-    url: 'https://www.linkedin.com/in/hetaridev/',
+    label: 'Portfolio',
+    url: 'https://anakha-portfolio.vercel.app',
   },
 ];
 
 const resourceLinks = [
   {
-    label: 'Pillarstack',
-    url: 'https://www.pillarstack.com',
+    label: 'GitHub Profile',
+    url: 'https://github.com/anakhas771',
   },
   {
-    label: 'Figma Template',
-    url: 'https://www.figma.com/community/file/1328038510191576951/project-starter-template',
+    label: 'Portfolio Website',
+    url: 'https://anakha-portfolio.vercel.app',
   },
 ];
 
 const heroText =
-  'A freelance full-stack developer, making good shit since 2023, hiding bad shit since 2023.';
+  'B.Tech Computer Science graduate seeking entry-level administration, office support and operations opportunities in the UAE.';
 
-const locationPlace = `15°22'22.0"N 44°10'39.5"E`;
-const locationCountry = 'Yemen, Sanaa';
-
-// cal.com
-const dataCalNamespace = '30min';
-const dataCalLink = 'brhoom/30min';
-const dataCalConfig =
-  '{"layout":"month_view", "theme": "dark", "brand": "#8C8C73"}';
+const locationPlace = 'Kerala, India';
+const locationCountry = 'Open to relocate to the UAE';
 
 export {
   socialLinks,
@@ -85,7 +53,4 @@ export {
   locationCountry,
   navLinks,
   navbarLinks,
-  dataCalNamespace,
-  dataCalLink,
-  dataCalConfig,
 };
