@@ -6,7 +6,7 @@ export type navLinkType = {
 
 const navLinks = [
   { label: 'Skills', url: '#services' },
-  { label: 'Career Highlights', url: '#works' },
+  { label: 'Experience & Projects', url: '#works' },
   { label: 'About', url: '#about-me-section' },
   { label: 'Contact', url: '#contact-section' },
 ];
@@ -16,28 +16,23 @@ const navbarLinks = [
   ...navLinks,
 ];
 
-// Public professional links
+// Public contact and professional links
 const socialLinks = [
   {
-    label: 'GitHub',
-    url: 'https://github.com/anakhas771',
+    label: 'Email',
+    url: 'mailto:anakhas771@gmail.com',
   },
   {
-    label: 'Portfolio',
-    url: 'https://anakha-portfolio.vercel.app',
+    label: 'LinkedIn',
+    url: 'https://www.linkedin.com/in/anakhas07',
+  },
+  {
+    label: 'Instagram',
+    url: 'https://www.instagram.com/_an_akha__/',
   },
 ];
 
-const resourceLinks = [
-  {
-    label: 'GitHub Profile',
-    url: 'https://github.com/anakhas771',
-  },
-  {
-    label: 'Portfolio Website',
-    url: 'https://anakha-portfolio.vercel.app',
-  },
-];
+const resourceLinks = [];
 
 const heroText =
   'B.Tech Computer Science graduate seeking entry-level administration, office support and operations opportunities in the UAE.';
