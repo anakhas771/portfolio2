@@ -2,16 +2,16 @@
 <template>
   <section id="works" class="common-padding mb-20">
     <div class="flex flex-col">
-      <h3 class="heading-1 text-start leading-none font-bold uppercase">
+      <h3 class="text-[clamp(2.35rem,7.4vw,6.5rem)] text-start leading-[0.95] font-bold uppercase">
         Experience & projects /
       </h3>
 
-      <div class="md:column-gap text-flax-smoke-300 mt-[5%] grid grid-cols-12 justify-end lg:grid">
-        <p class="heading-6 text-flax-smoke-300/85 col-span-4 text-center text-nowrap lg:col-start-2">
+      <div class="md:column-gap text-flax-smoke-300 mt-8 grid grid-cols-1 gap-3 justify-end sm:gap-5 lg:mt-[5%] lg:grid-cols-12">
+        <p class="heading-6 text-flax-smoke-300/85 text-left lg:col-span-4 lg:col-start-2 lg:text-center">
           ( SELECTED WORK )
         </p>
 
-        <p class="heading-4 font-fancy col-span-8 w-full text-balance sm:font-semibold lg:col-span-7">
+        <p class="heading-4 font-fancy w-full text-balance sm:font-semibold lg:col-span-7 lg:col-start-6">
           Practical reporting and administrative solutions built
           to support business operations and management decisions.
         </p>
@@ -48,11 +48,11 @@
             </span>
           </div>
 
-          <h3 class="heading-3 mt-6 max-w-[22ch] leading-tight font-bold uppercase">
+          <h3 class="mt-6 max-w-[22ch] text-[clamp(1.4rem,3.5vw,2.3rem)] leading-tight font-bold uppercase">
             UAE Office Operations Command Centre
           </h3>
 
-          <p class="heading-6 text-flax-smoke-300 mt-4 max-w-[58ch] leading-relaxed">
+          <p class="text-flax-smoke-300 mt-4 max-w-[58ch] text-base leading-relaxed sm:text-lg">
             An interactive business performance dashboard and
             administrative decision-support system developed in
             Microsoft Excel using simulated corporate data.
@@ -89,7 +89,7 @@
       <article
         v-for="(item, index) in careerItems"
         :key="item.title"
-        class="border-flax-smoke-500/50 flex min-h-[22rem] flex-col justify-between rounded-lg border bg-[#11110F] p-6 sm:p-7"
+        class="border-flax-smoke-500/50 flex min-h-[18rem] flex-col justify-between rounded-lg border bg-[#11110F] p-5 sm:min-h-[22rem] sm:p-7"
       >
         <div>
           <div class="flex items-center justify-between gap-3">
@@ -102,11 +102,11 @@
             </span>
           </div>
 
-          <h3 class="heading-3 mt-12 leading-tight font-bold uppercase">
+          <h3 class="mt-8 text-[clamp(1.3rem,3vw,2rem)] leading-tight font-bold uppercase sm:mt-12">
             {{ item.title }}
           </h3>
 
-          <p class="heading-6 text-flax-smoke-300 mt-5 leading-relaxed">
+          <p class="text-flax-smoke-300 mt-5 text-sm leading-relaxed sm:text-base">
             {{ item.description }}
           </p>
         </div>

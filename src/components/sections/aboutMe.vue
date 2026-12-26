@@ -26,20 +26,20 @@
       <h3
         id="little-bit-about-me"
         v-html="aboutMe"
-        class="heading-1-alt lg:heading-1 section-heading col-span-full leading-none font-extrabold uppercase md:col-span-8 md:col-start-6"
+        class="section-heading col-span-full text-[clamp(2.5rem,8vw,6.5rem)] leading-[0.95] font-extrabold uppercase md:col-span-8 md:col-start-6"
       ></h3>
     </div>
 
     <div class="padding-y md:column-gap mt-6 grid grid-cols-12">
       <div class="col-span-11 mt-10 md:col-span-8 md:col-start-6">
-        <p class="heading-4 relative w-full max-w-[40ch] leading-snug font-medium text-balance">
+        <p class="relative w-full max-w-[40ch] text-[clamp(1.1rem,2.5vw,1.8rem)] leading-snug font-medium text-balance">
           I’m Anakha S, a B.Tech Computer Science and Engineering graduate from
           Kerala, India, preparing for an entry-level career in administration,
           office support and operations in the UAE.
         </p>
 
-        <div class="text-flax-smoke-300 mt-[5%] flex justify-start gap-10 sm:gap-20">
-          <p class="heading-6 text-flax-smoke-300/85 text-center text-nowrap">
+        <div class="text-flax-smoke-300 mt-8 flex flex-col justify-start gap-4 sm:mt-[5%] sm:flex-row sm:gap-12 lg:gap-20">
+          <p class="heading-6 text-flax-smoke-300/85 text-left sm:text-center">
             ( ABOUT ME )
           </p>
           <div class="heading-6 font-fancy w-full text-balance sm:max-w-[40ch]">
@@ -58,7 +58,7 @@
               open to relocating to the UAE.
             </p>
             <p class="mt-6">
-              <strong>Language proficiency:</strong> English · Hindi · Tamil
+              <strong>Language proficiency:</strong> English · Hindi · Tamil · Malayalam
             </p>
           </div>
         </div>

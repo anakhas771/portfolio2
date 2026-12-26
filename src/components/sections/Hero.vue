@@ -6,14 +6,14 @@
     >
       <div class="relative flex w-full flex-col items-center">
         <div class="w-full items-end overflow-clip">
-          <div class="flex w-full items-start gap-10">
+          <div class="flex w-full items-start gap-3 sm:gap-10">
             <MyName />
             <Star id="star" class="hide-on-mobile translate-x-full" />
           </div>
         </div>
 
-        <div class="lg:column-gap spacing-t grid w-full grid-cols-12">
-          <div class="col-span-full flex flex-col items-start gap-14 sm:col-span-4">
+        <div class="lg:column-gap spacing-t grid w-full grid-cols-12 gap-x-3 gap-y-5 sm:gap-0">
+          <div class="col-span-7 flex min-w-0 flex-col items-start gap-7 sm:col-span-4 sm:gap-14">
             <div class="overflow-hidden">
               <svg
                 id="down-arrow"
@@ -42,10 +42,10 @@
             <p
               v-html="whoAmI"
               id="whoAmI"
-              class="who-am-i heading-5 w-full max-w-[30ch] overflow-clip leading-snug font-medium text-balance sm:max-w-[37ch] lg:text-start"
+              class="who-am-i w-full max-w-[30ch] overflow-clip text-[clamp(0.95rem,2.7vw,1.25rem)] leading-snug font-medium text-balance sm:max-w-[37ch] lg:text-start"
             ></p>
 
-            <div class="relative origin-left overflow-hidden sm:scale-150">
+            <div class="relative origin-left overflow-hidden sm:scale-125 lg:scale-150">
               <div id="contact-btn" class="flex -translate-y-full">
                 <Button label="Email me" url="mailto:anakhas771@gmail.com" />
               </div>
@@ -54,7 +54,7 @@
 
           <div
             id="profile-container"
-            class="relative col-span-4 mt-10 h-[20vh] max-w-lg overflow-hidden rounded-lg bg-[#171714] select-none sm:mt-0 sm:h-full md:h-[50vh]"
+            class="relative col-span-5 mt-0 h-[clamp(12.5rem,28svh,21rem)] w-full max-w-lg overflow-hidden rounded-lg bg-[#171714] select-none sm:col-span-4 sm:mt-0 sm:h-full md:h-[50vh]"
           >
             <img
               :src="profile"
@@ -64,7 +64,7 @@
             <div class="pointer-events-none absolute inset-0 rounded-lg border border-white/10"></div>
           </div>
 
-          <div class="relative col-span-8 size-full overflow-clip text-end sm:col-span-4">
+          <div class="relative col-span-full min-h-20 w-full overflow-clip text-end sm:col-span-4 sm:min-h-0">
             <div
               id="available-for-work"
               class="absolute right-0 bottom-0 flex translate-y-full flex-col items-end"
@@ -72,7 +72,7 @@
               <p class="3xl:text-base block leading-snug font-medium -tracking-tight uppercase">
                 Open to UAE opportunities
               </p>
-              <h3 class="3xl:heading-1 heading-1-alt font-fancy block leading-none font-bold -tracking-tight">
+              <h3 class="font-fancy block text-[clamp(2.75rem,10vw,5.625rem)] leading-none font-bold -tracking-tight">
                 UAE
               </h3>
             </div>
