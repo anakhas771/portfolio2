@@ -6,7 +6,7 @@
     aria-label="Anakha S"
   >
     <h1
-      class="font-fancy text-[clamp(4rem,15vw,15rem)] leading-[0.78] font-extrabold tracking-[-0.08em] uppercase"
+      class="font-fancy text-[clamp(3rem,13vw,15rem)] leading-[0.78] font-extrabold tracking-[-0.08em] uppercase"
     >
       Anakha<span class="text-flax-smoke-400"> S.</span>
     </h1>
