@@ -1,7 +1,7 @@
 <template>
   <BurgerMenuBtn
     @click="toggleBtnClickAnimation"
-    class="z-9999 scale-0 drop-shadow-lg"
+    class="z-9999 scale-100 drop-shadow-lg md:scale-0"
     id="burger"
   />
 
@@ -97,14 +97,14 @@
       </MagneticEffect>
 
       <div class="flex justify-start">
-        <p class="heading-6 font-fancy text-flax-smoke-400 hidden font-bold uppercase select-none md:block">
+        <p class="heading-6 font-fancy text-flax-smoke-400 hidden font-bold uppercase select-none 2xl:block">
           open to UAE roles <br />
           administration & operations support
         </p>
       </div>
       <div class="flex">
         <ul
-          class="w-full flex-1 gap-1 overflow-y-hidden text-lg font-medium md:flex md:gap-2 md:text-xl lg:gap-4 lg:text-2xl xl:text-3xl"
+          class="hidden w-full flex-1 items-center justify-end gap-2 overflow-y-hidden text-sm font-medium lg:flex lg:gap-3 xl:gap-4 xl:text-base 2xl:text-lg"
         >
           <Link
             v-for="(l, index) in navLinks"
