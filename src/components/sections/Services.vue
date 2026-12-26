@@ -4,20 +4,20 @@
       <h3
         id="what-i-do"
         v-html="whatIDo"
-        class="heading-1 font-extrabold uppercase"
+        class="text-[clamp(2.5rem,8vw,6.5rem)] leading-[0.95] font-extrabold uppercase"
       ></h3>
 
       <div
         id="services-text"
-        class="grid-gap text-flax-smoke-300 mt-[5%] grid grid-cols-12 justify-end opacity-0 lg:grid"
+        class="grid-gap text-flax-smoke-300 mt-8 grid grid-cols-1 gap-3 justify-end opacity-0 sm:mt-10 lg:mt-[5%] lg:grid-cols-12"
       >
         <p
-          class="heading-6 text-flax-smoke-300/85 col-span-4 col-start-0 text-center text-nowrap md:col-start-4"
+          class="heading-6 text-flax-smoke-300/85 text-left lg:col-span-4 lg:col-start-2 lg:text-center"
         >
           ( ROLE-READY SKILLS )
         </p>
         <p
-          class="heading-4 font-fancy col-span-8 w-full text-balance sm:font-semibold md:col-span-5"
+          class="heading-4 font-fancy w-full text-balance sm:font-semibold lg:col-span-7 lg:col-start-6"
         >
           Practical digital, administrative and communication skills for office
           support and operations roles.
@@ -26,7 +26,7 @@
     </div>
 
     <div class="relative mt-12 w-full lg:mt-[10%]">
-      <div class="mt-12 flex flex-col justify-between gap-y-16">
+      <div class="mt-8 flex flex-col justify-between gap-y-10 sm:mt-12 md:gap-y-16">
         <ServicesCard
           v-for="(card, index) in servicesCardProps"
           :key="index"
@@ -34,7 +34,7 @@
           :title="card.title"
           :headings="card.headings"
           :shape="card.shape"
-          class="border-flax-smoke-500/50 sticky border-t bg-[#0B0B0A]"
+          class="border-flax-smoke-500/50 sticky border-t bg-[#0B0B0A] max-md:static max-md:top-auto max-md:mb-0"
           :class="getStyle(index)"
         />
       </div>
