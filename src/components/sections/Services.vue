@@ -16,9 +16,11 @@
         >
           ( ROLE-READY SKILLS )
         </p>
-        <p class="heading-4 font-fancy col-span-8 w-full text-balance sm:font-semibold md:col-span-5">
-          Practical digital, administrative and communication skills for
-          office support and operations roles.
+        <p
+          class="heading-4 font-fancy col-span-8 w-full text-balance sm:font-semibold md:col-span-5"
+        >
+          Practical digital, administrative and communication skills for office
+          support and operations roles.
         </p>
       </div>
     </div>
@@ -89,7 +91,7 @@
         'Calendar, appointment & meeting support',
         'Customer service & team coordination',
         'Task prioritization, accuracy & follow-up',
-        'Languages: English, Hindi & Tamil',
+        'Languages: English, Hindi, Malayalam & Tamil',
       ],
       shape: `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
   <path d="M100 0L170.711 29.2893L200 100L170.711 170.711L100 200L29.2893 170.711L0 100L29.2893 29.2893L100 0Z"/>
