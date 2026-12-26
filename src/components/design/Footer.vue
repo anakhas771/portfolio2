@@ -1,6 +1,6 @@
 <template>
-  <footer class="relative flex flex-col items-center justify-center gap-20 p-[2%]">
-    <div class="grid w-full grid-cols-2 text-base sm:gap-x-6 md:grid-cols-12">
+  <footer class="relative flex flex-col items-center justify-center gap-12 p-[4%] sm:gap-20 sm:p-[2%]">
+    <div class="grid w-full grid-cols-1 gap-8 text-base sm:grid-cols-2 sm:gap-x-6 md:grid-cols-12">
       <div
         v-for="section in footerSections"
         :key="section.title"
@@ -22,15 +22,15 @@
       </div>
     </div>
 
-    <div class="grid w-full grid-cols-12">
-      <div class="col-span-7 place-content-center md:col-span-6">
-        <h6 class="heading-4 sm:heading-2 leading-none font-bold">
+    <div class="grid w-full grid-cols-1 gap-6 sm:grid-cols-12">
+      <div class="col-span-full place-content-center sm:col-span-7 md:col-span-6">
+        <h6 class="text-[clamp(1.25rem,3.5vw,3rem)] leading-tight font-bold">
           © {{ new Date().getFullYear() }} Anakha S. <br />
           All rights reserved.
         </h6>
       </div>
 
-      <div class="col-span-5 place-content-center max-sm:place-content-end md:col-span-3">
+      <div class="col-span-full place-content-center sm:col-span-5 sm:place-content-end md:col-span-3">
         <p class="heading-6 font-bold uppercase">Based in</p>
         <p class="heading-6">Kerala, India</p>
         <p class="heading-6 mt-2 font-bold uppercase">Career interest</p>
